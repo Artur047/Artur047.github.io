@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Electrónica | Componentes y Reparación Koblenz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Pantalla de Inicio -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <h1 class="splash-title">MEGA ELECTRÓNICA</h1>
+            <p class="splash-subtitle">Puebla</p>
+            
+            <div class="splash-badges">
+                <span class="splash-badge"><i class="fas fa-headphones"></i> Audio y Video</span>
+                <span class="splash-badge"><i class="fas fa-microchip"></i> Componentes</span>
+                <span class="splash-badge"><i class="fas fa-tools"></i> Reparación Koblenz</span>
+                <span class="splash-badge"><i class="fas fa-tv"></i> Pantallas y Bocinas</span>
+            </div>
+            
+            <div class="splash-info">
+                <i class="fas fa-map-marker-alt"></i> Av. 16 de Septiembre #6125 Local A, Puebla, Pue. 72410<br>
+                <i class="fas fa-phone"></i> 22-25-83-87-68<br>
+                <i class="fas fa-clock"></i> Lun-Vie: 10:00 - 18:00 Sáb: 10:00 - 14:00
+            </div>
+            
+            <button class="splash-btn" id="exploreBtn">
+                <i class="fas fa-store"></i> Ver Catálogo
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Tienda Principal (Solo Catálogo) -->
+    <div class="main-store" id="mainStore">
+        <!-- Header -->
+        <header class="store-header">
+            <div class="header-container">
+                <div class="store-title">
+                    <h1>
+                        <i class="fas fa-bolt" style="color: #ffd700;"></i>
+                        MEGA <span>ELECTRÓNICA</span>
+                    </h1>
+                </div>
+                
+                <div class="store-info">
+                    <span><i class="fas fa-map-marker-alt"></i> Puebla </span>
+                    <span><i class="fas fa-phone-alt"></i> 22-25-83-87-68</span>
+                    <span><i class="fas fa-clock"></i> Lun-Vie 10:00-18:00, Sáb 10:00-14:00</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Categorías -->
+        <div class="categories-container">
+            <div class="categories">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-border-all"></i> Todos
+                </button>
+                <button class="category-btn" data-category="audio">
+                    <i class="fas fa-headphones"></i> Audio y Video
+                </button>
+                <button class="category-btn" data-category="componentes">
+                    <i class="fas fa-microchip"></i> Componentes
+                </button>
+                <button class="category-btn" data-category="herramientas">
+                    <i class="fas fa-tools"></i> Herramientas
+                </button>
+                <button class="category-btn" data-category="cables">
+                    <i class="fas fa-plug"></i> Cables
+                </button>
+                <button class="category-btn" data-category="reparacion">
+                    <i class="fas fa-tv"></i> Reparación
+                </button>
+            </div>
+        </div>
+
+        <!-- Grid de Productos (Solo Visualización) -->
+        <div class="products-container">
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+
+        <!-- Sección de Servicios de Reparación -->
+        <div class="repair-section">
+            <div class="repair-container">
+                <div class="repair-header">
+                    <h2><i class="fas fa-tools"></i> Servicio Técnico Especializado</h2>
+                    <p>Especialistas en reparación de electrodomésticos Koblenz, pantallas y bocinas</p>
+                </div>
+                
+                <div class="repair-brands">
+                    <span class="brand-tag"><i class="fas fa-check-circle"></i> Koblenz</span>
+                    <span class="brand-tag"><i class="fas fa-check-circle"></i> Samsung</span>
+                    <span class="brand-tag"><i class="fas fa-check-circle"></i> LG</span>
+                    <span class="brand-tag"><i class="fas fa-check-circle"></i> Sony</span>
+                </div>
+                
+                <div class="repair-services">
+                    <div class="service-card">
+                        <i class="fas fa-tv"></i>
+                        <h3>Pantallas</h3>
+                        <p>Reparación de pantallas LED, LCD y Smart TV</p>
+                        <p class="price-tag">Desde $350</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-volume-up"></i>
+                        <h3>Bocinas</h3>
+                        <p>Reparación de bocinas, soundbars y equipos de audio</p>
+                        <p class="price-tag">Desde $180</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-blender"></i>
+                        <h3>Koblenz</h3>
+                        <p>Reparación de licuadoras, aspiradoras y planchas</p>
+                        <p class="price-tag">Desde $150</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-battery-full"></i>
+                        <h3>Cargadores</h3>
+                        <p>Reparación de cargadores de laptop y dispositivos</p>
+                        <p class="price-tag">Desde $120</p>
+                    </div>
+                </div>
+                
+                <!-- Formulario de Contacto para Reparación -->
+                <div class="contact-info">
+                    <h3>¿Necesitas reparación?</h3>
+                    <p>Contáctanos para solicitar un presupuesto sin costo</p>
+                    <div class="contact-buttons">
+                        <a href="tel:2225838768" class="contact-btn">
+                            <i class="fas fa-phone-alt"></i> Llamar ahora
+                        </a>
+                        <a href="https://wa.me/522222011861" class="contact-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Redes Sociales -->
+        <div class="social-section">
+            <div class="social-container">
+                <h3><i class="fas fa-hashtag"></i> Contáctanos</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/Mega-Electronica" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-facebook"></i> MegaElectronicaPuebla
+                    </a>
+                    <a href="https://wa.me/522222011861" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-whatsapp"></i> 22-22-01-18-61
+                    </a>
+                    <a href="mailto:mega_electronica@hotmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i> mega_electronica@hotmail.com
+                    </a>
+                </div>
+                <p style="margin-top: 2rem; opacity: 0.8;">
+                    <i class="fas fa-truck"></i> Entregas disponibles en Puebla
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-carga de imágenes -->
+    <div style="display: none;">
+        <img src="Juego de desarmadores.jpg" alt="preload">
+        <img src="Juego de desarmadores 1.0.jpg" alt="preload">
+        <img src="Kit pinzas de presicion.jpg" alt="preload">
+        <img src="Cable para microfono.jpg" alt="preload">
+        <img src="Cable para guitarra.jpg" alt="preload">
+        <img src="Cable UTP.jpg" alt="preload">
+        <img src="Adaptador USB 2.0 A USB Tipo C.jpg" alt="preload">
+        <img src="Luces led.jpg" alt="preload">
+        <img src="Tarjeta de pruebas.jpg" alt="preload">
+        <img src="4 switch.jpg" alt="preload">
+        <img src="Cimta de aislar.jpg" alt="preload">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
